@@ -56,7 +56,7 @@ const html = `
 
   <section class="band cs-band">
     <div class="wrap">
-      <header class="sec-head reveal"><p class="eyebrow">Key decisions</p><h2>What I chose, and what it cost.</h2></header>
+      <header class="sec-head reveal"><p class="eyebrow">Key decisions</p><h2>The calls that shaped the design.</h2></header>
       <div class="cs-decisions">
         ${S.decisions.map((d) => `<div class="card reveal"><h3>${d.k}</h3><p>${d.v}</p></div>`).join('')}
       </div>
