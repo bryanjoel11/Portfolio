@@ -25,7 +25,7 @@ const html = `
         ${S.facts.map((f) => `<div><dt>${f.k}</dt><dd>${f.v}</dd></div>`).join('')}
       </dl>
       <figure class="cs-cover hero-in" style="--d:320ms">
-        <img src="${S.cover.img}" alt="${S.cover.caption}" width="1600" height="1000" />
+        <img src="${S.cover.img}" alt="${S.cover.caption}" width="1600" height="912" />
         <figcaption>${S.cover.caption}</figcaption>
       </figure>
     </div>
