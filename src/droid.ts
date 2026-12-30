@@ -25,7 +25,7 @@ const html = `
         ${S.facts.map((f) => `<div><dt>${f.k}</dt><dd>${f.v}</dd></div>`).join('')}
       </dl>
       <figure class="cs-cover hero-in" style="--d:320ms">
-        <img src="${S.cover.img}" alt="${S.cover.caption}" width="1600" height="912" />
+        <img src="${S.cover.img}" alt="${S.cover.caption}" width="1600" height="1000" />
         <figcaption>${S.cover.caption}</figcaption>
       </figure>
     </div>
@@ -44,9 +44,9 @@ const html = `
       <ol class="cs-steps">
         ${S.steps
           .map(
-            (s, i) => `<li class="cs-step reveal">
+            (s, i) => `<li class="cs-step reveal${s.imgs.length ? '' : ' text-only'}">
           <div class="cs-step-text"><p class="work-num">0${i + 1}</p><h3>${s.title}</h3><p>${s.text}</p></div>
-          <div class="cs-step-media ${s.imgs.length > 1 ? 'pair' : ''}">${s.imgs.map((m) => figure(m.src, m.caption)).join('')}</div>
+          ${s.imgs.length ? `<div class="cs-step-media ${s.imgs.length > 1 ? 'pair' : ''}">${s.imgs.map((m) => figure(m.src, m.caption)).join('')}</div>` : ''}
         </li>`,
           )
           .join('')}
