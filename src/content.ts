@@ -123,7 +123,7 @@ export const SCOUT = {
     { k: 'Tools', v: 'Blender, 3D printing (PETG), ESP32 microcontroller' },
     { k: 'Status', v: 'Concept, sketches and 3D model done. Build is next.' },
   ],
-  cover: { img: './img/scout/01-hero-droid-v35.jpg', caption: 'The droid from every side: three-quarter front, head, side, three-quarter back and front.' },
+  cover: { img: './img/scout/cover-v2.jpg', caption: 'The current front view, with the head, side, back and front views.' },
   challenge:
     'I wanted to take one character all the way from an idea to a working animatronic myself: a companion droid, worn on the body, that feels alive. A character worn on the body has to read from a distance, survive real wear and fit a budget, so the limits were tight. It had to weigh under 1.5 lb with its battery, cost around $100, and be buildable by someone new to electronics and 3D modeling.',
   role:
